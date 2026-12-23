@@ -2,14 +2,6 @@
   "versionCode": 20101,
   "versionName": "1.2.1",
   "apks": {
-    "arm64-v8a": {
-      "url": "https://github.com/himeshupa/sakhi-updates/releases/download/v1.2.1/Sakhi-arm64.apk",
-      "bytes": 33063186
-    },
-    "armeabi-v7a": {
-      "url": "https://github.com/himeshupa/sakhi-updates/releases/download/v1.2.1/Sakhi-arm32.apk",
-      "bytes": 25245936
-    },
     "universal": {
       "url": "https://github.com/himeshupa/sakhi-updates/releases/download/v1.2.1/Sakhi.apk",
       "bytes": 83758027
