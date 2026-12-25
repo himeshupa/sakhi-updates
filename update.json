@@ -1,14 +1,14 @@
 {
-  "versionCode": 20101,
-  "versionName": "1.2.1",
+  "versionCode": 20102,
+  "versionName": "1.2.2",
   "apks": {
     "universal": {
-      "url": "https://github.com/himeshupa/sakhi-updates/releases/download/v1.2.1/Sakhi.apk",
-      "bytes": 83758027
+      "url": "https://raw.githubusercontent.com/himeshupa/sakhi-updates/588f4650b5847ed68cdeb4df774d2e148897c57f/Sakhi.apk",
+      "bytes": 83856321
     }
   },
   "notes": {
-    "hi": "अब सखी ऐप के अंदर से ही अपडेट होता है — दोबारा इंस्टॉल नहीं करना।",
-    "en": "Sakhi now updates from inside the app — no need to install again."
+    "hi": "कई गलतियाँ ठीक कीं: SOS बटन, हिंदी SMS, AI गार्ड और छोटे फ़ोन पर स्क्रीन। सारा डेटा सुरक्षित रहता है।",
+    "en": "Many fixes: SOS buttons, Hindi SMS, AI guard and small-phone screens. All your data stays safe."
   }
 }
