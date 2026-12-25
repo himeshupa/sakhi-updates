@@ -1,14 +1,14 @@
 {
-  "versionCode": 20102,
-  "versionName": "1.2.2",
+  "versionCode": 20103,
+  "versionName": "1.2.3",
   "apks": {
     "universal": {
-      "url": "https://raw.githubusercontent.com/himeshupa/sakhi-updates/588f4650b5847ed68cdeb4df774d2e148897c57f/Sakhi.apk",
-      "bytes": 83856321
+      "url": "https://raw.githubusercontent.com/himeshupa/sakhi-updates/58b3a0a8636ff4dd01191f3aff9b52be18d82a4a/Sakhi.apk",
+      "bytes": 83856326
     }
   },
   "notes": {
-    "hi": "कई गलतियाँ ठीक कीं: SOS बटन, हिंदी SMS, AI गार्ड और छोटे फ़ोन पर स्क्रीन। सारा डेटा सुरक्षित रहता है।",
-    "en": "Many fixes: SOS buttons, Hindi SMS, AI guard and small-phone screens. All your data stays safe."
+    "hi": "ज़रूरी अपडेट: अब SOS का SMS हर फ़ोन से जाता है और परिवार को कॉल भी लगती है। सारा डेटा सुरक्षित रहता है।",
+    "en": "Important update: the SOS SMS now goes out from every phone, and the family call always starts. All your data stays safe."
   }
 }
